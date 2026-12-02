@@ -76,7 +76,6 @@ chưa có thông tin :v
 Phản hồi khảo sát: [Start Again: Story and Core \- Google Biểu mẫu](https://docs.google.com/forms/d/179p1sRNoKAW7FHVpDw1gZDeEhrJ1OTClPvyl9gnryo0/edit#responses)   
 Bài khảo sát: [Start Again: Story, Game Core and Gameplay](https://docs.google.com/forms/d/e/1FAIpQLScJOa1q1ZJ9b371uYQmBTMkcS_s-_LtBPoOQZAdqB_QGAjQbQ/viewform)   
 Project Status: [Project Status \- Google Trang tính](https://docs.google.com/spreadsheets/d/1eQaj4cksV0rW5Nl-6W104rwSF9tgUoezbfpFwOY8QUs/edit?gid=1386834576#gid=1386834576)   
-Admin UseCase: [ADMIN USE CASE \- Google Tài liệu](https://docs.google.com/document/d/1CzuaDGDTJyjtn0gk-3EZz7leqLkHouMrcf3s6hPL8fE/edit?tab=t.0)   
 Đặc tả Use Case: [ĐẶC TẢ USE CASE \- Google Tài liệu](https://docs.google.com/document/d/1noFjEOHw4BTnydBE1hYmyxxj_iC0BOaCaG6oIr_70xo/edit?tab=t.ahbexf20bzyd) 
 
 **TÀI LIỆU KHÁC**
